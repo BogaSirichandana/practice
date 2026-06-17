@@ -1,0 +1,15 @@
+db.students.insertOne({
+  name: "Siri",
+  rollno: "2203A51001",
+  cgpa: 8.5
+});
+
+db.students.find();
+
+db.students.find({
+  cgpa: { $gt: 8 }
+});
+
+db.students.deleteOne({
+  rollno: "2203A51001"
+});
